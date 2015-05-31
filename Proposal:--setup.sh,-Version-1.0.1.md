@@ -39,3 +39,5 @@ Run the apt-get command to install Apache, MySQL, PHP5, webmin, and phpMyadmin. 
 `echo "If this is a fresh install of Ubuntu (or if you do not know your password), you can run sudo passwd ubuntu to set a new one.";`
 `echo "If you would prefer FTP access to this server instead of SSH, consider running sudo apt-get install proftpd to install an FTP server.";`
 `echo "This script has executed.  If you experience an error from apt-get, please make an issue @ https://github.com/whotooktwarden/QuickGatewayKit";`
+
+Proposal [committed](https://github.com/whotooktwarden/QuickGatewayKit/commit/bbec866a0cc3d71705659fce556c33d6b8ef4a18).  Topic closed.
