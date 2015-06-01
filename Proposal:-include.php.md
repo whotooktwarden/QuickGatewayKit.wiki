@@ -1,4 +1,8 @@
-include.php
+#Proposal closed.
+
+design [here](https://github.com/whotooktwarden/QuickGatewayKit/wiki/Design:-include.php) and first commit [here](https://github.com/whotooktwarden/QuickGatewayKit/commit/60677e07337611162d527bf5c9afd32ccb94f77a).
+
+include.php, 
 
 The function of this PHP file is to define the following attributes of the website.  Simply refractor into the pages an include statement for this file and remove static data with a call to the PHP script.
 
