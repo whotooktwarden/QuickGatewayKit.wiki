@@ -3,6 +3,8 @@
 The second half of the work of include.php is to investigate which pages will require these calls.  Once those pages are collected here, a commit can be pushed, version 1.0.2 can be released, and then the preparation for [version 1.1](https://github.com/whotooktwarden/QuickGatewayKit/wiki/Proposal:--Version-1.1,-Test-Default-Deposit-Option) can begin.
 
 The below designed php script was committed [here](https://github.com/whotooktwarden/QuickGatewayKit/commit/60677e07337611162d527bf5c9afd32ccb94f77a).
+
+
 //Declare and instantiate the operatorName variable, store default as QuickGateway Operator:
 
 $operatorName = "QuickGateway Operator"; //  string value
