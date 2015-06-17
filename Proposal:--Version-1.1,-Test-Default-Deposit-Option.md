@@ -1,3 +1,5 @@
+# Read more [here](https://github.com/whotooktwarden/QuickGatewayKit/issues/6) about the features to be implemented with this version.
+
 # In Version 1.1, include the following functionality:
 
 
